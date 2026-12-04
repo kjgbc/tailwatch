@@ -1,0 +1,7 @@
+1/4 TailWatch 2026-12-04 — Solana long-tail daily brief. Top movers, top Tail Scores, new pools. Data by CoinGecko API. Watchlist: SOL -8.5% 24h. Best: BONK +6.5%. Worst: POPCAT -12.3%. Top gainer: MOON / SOL +963.0% 24h, $2.4M volume, Tail Score 58.8.
+
+2/4 Top loser: DUMP / SOL -87.0% 24h, Tail Score 40.5. Tail Score 95.9 (Strong): AAA / SOL, liquidity $800.0k. Tail Score 66.6 (Watch): MID / SOL, liquidity $250.0k. Tail Score 58.8 (Watch): MOON / SOL, liquidity $120.0k. Tail Score 40.5 (Risky): DUMP / SOL, liquidity $60.0k.
+
+3/4 Tail Score 23.1 (Avoid): THIN / SOL, liquidity $500. New pool: SPROUT / SOL — 61.7/100 (Watch), liquidity $400.0k. New pool: FRESH / SOL — 44.2/100 (Risky), liquidity $25.0k. Strong pick: AAA / SOL — Tail Score 95.9/100, liquidity $800.0k.
+
+4/4 Sell pressure: DUMP / SOL — only 10% buys in 24h (100 buys vs 900 sells). Scores are provisional: holder/security data needs the Analyst key. Not financial advice. Full brief in the repo.
