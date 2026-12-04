@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TailWatch — Solana Long-Tail Daily Scout</title>
+<style>
+body { font-family: system-ui, -apple-system, sans-serif; max-width: 920px;
+  margin: 0 auto; padding: 0 1rem 3rem; color: #1a1a1a; line-height: 1.5; }
+header.hero { background: #0f172a; color: #fff; border-radius: 12px;
+  padding: 1.5rem 1.75rem; margin-top: 1rem; }
+header.hero h1 { margin: 0 0 .25rem; font-size: 1.9rem; }
+header.hero p { margin: .35rem 0; color: #cbd5e1; }
+header.hero .tag { display: inline-block; background: #14b8a6; color: #042f2e;
+  font-weight: 700; font-size: .8rem; border-radius: 999px; padding: .15rem .6rem; }
+h2 { border-bottom: 2px solid #e2e8f0; padding-bottom: .3rem; margin-top: 2rem; }
+table { border-collapse: collapse; width: 100%; margin: .5rem 0 1rem; }
+th, td { border: 1px solid #ddd; padding: .45rem .6rem; text-align: left; }
+th { background: #f1f5f9; }
+.bar { height: 10px; background: #e2e8f0; border-radius: 5px; overflow: hidden; min-width: 120px; }
+.bar > span { display: block; height: 100%; background: #14b8a6; }
+.bar.strong > span { background: #059669; }
+.bar.watch > span { background: #d97706; }
+.bar.risky > span { background: #dc2626; }
+.verdict { font-weight: 700; }
+.verdict.strong { color: #059669; } .verdict.watch { color: #b45309; }
+.verdict.risky { color: #dc2626; } .verdict.avoid { color: #7f1d1d; }
+.warn { background: #fff8e1; border: 1px solid #e6c200; padding: .7rem .9rem; border-radius: 8px; }
+pre { background: #0f172a; color: #e2e8f0; padding: .9rem 1rem; border-radius: 8px;
+  overflow-x: auto; font-size: .85rem; }
+code { background: #f1f5f9; padding: .1rem .3rem; border-radius: 4px; }
+pre code { background: none; padding: 0; }
+footer { color: #666; font-size: .9rem; margin-top: 2rem; }
+a { color: #0e7490; }
+</style>
+</head>
+<body>
+<header class="hero">
+<span class="tag">LONG TAIL HACKATHON &middot; AI AGENTS TRACK</span>
+<h1>TailWatch</h1>
+<p><strong>Solana long-tail daily scout.</strong> An autonomous agent that
+screens new and trending Solana pools, scores each one 0&ndash;100 on
+liquidity, pool age, holder concentration, security flags and sell
+pressure, and publishes a grounded daily brief &mdash; every figure from
+the CoinGecko API, nothing invented.</p>
+<p>Latest brief: <strong>2026-12-04</strong> &middot; generated
+2026-12-04T12:00:00+00:00 (UTC)</p>
+</header>
+<p class='warn'>Sample data — deterministic fixture for the demo (no live fetch). Run <code>python3 -m src.brief</code> for a live brief.</p>
+<p class='warn'>Scores are provisional — holder-concentration and mint/freeze-authority data need the CoinGecko Analyst key (form by 12 Dec). Scores are renormalised over liquidity, age and sell pressure only.</p>
+
+<h2>Top Tail Scores</h2>
+<table><tr><th>Pool</th><th>Tail Score</th><th>Liquidity</th><th>Link</th></tr>
+<tr><td>AAA / SOL</td><td><div class='bar strong'><span style='width:96%'></span></div><span class='verdict strong'>95.9 — Strong</span></td><td>$800.0k</td><td><a href="https://www.geckoterminal.com/solana/pools/sample1">pool</a></td></tr><tr><td>MID / SOL</td><td><div class='bar watch'><span style='width:67%'></span></div><span class='verdict watch'>66.6 — Watch</span></td><td>$250.0k</td><td><a href="https://www.geckoterminal.com/solana/pools/sample5">pool</a></td></tr><tr><td>MOON / SOL</td><td><div class='bar watch'><span style='width:59%'></span></div><span class='verdict watch'>58.8 — Watch</span></td><td>$120.0k</td><td><a href="https://www.geckoterminal.com/solana/pools/sample2">pool</a></td></tr><tr><td>DUMP / SOL</td><td><div class='bar risky'><span style='width:40%'></span></div><span class='verdict risky'>40.5 — Risky</span></td><td>$60.0k</td><td><a href="https://www.geckoterminal.com/solana/pools/sample3">pool</a></td></tr><tr><td>THIN / SOL</td><td><div class='bar risky'><span style='width:23%'></span></div><span class='verdict risky'>23.1 — Avoid</span></td><td>$500</td><td><a href="https://www.geckoterminal.com/solana/pools/sample4">pool</a></td></tr>
+</table>
+
+<h2>Top movers (24h)</h2>
+<table><tr><th>Pool</th><th>24h change</th><th>24h volume</th><th>Tail Score</th></tr>
+<tr><td>MOON / SOL</td><td>+963.0%</td><td>$2.4M</td><td><div class='bar watch'><span style='width:59%'></span></div><span class='verdict watch'>58.8 — Watch</span></td></tr><tr><td>THIN / SOL</td><td>+45.0%</td><td>$80.0k</td><td><div class='bar risky'><span style='width:23%'></span></div><span class='verdict risky'>23.1 — Avoid</span></td></tr><tr><td>AAA / SOL</td><td>+12.0%</td><td>$500.0k</td><td><div class='bar strong'><span style='width:96%'></span></div><span class='verdict strong'>95.9 — Strong</span></td></tr><tr><td>DUMP / SOL</td><td>-87.0%</td><td>$900.0k</td><td><div class='bar risky'><span style='width:40%'></span></div><span class='verdict risky'>40.5 — Risky</span></td></tr><tr><td>MID / SOL</td><td>-4.0%</td><td>$150.0k</td><td><div class='bar watch'><span style='width:67%'></span></div><span class='verdict watch'>66.6 — Watch</span></td></tr>
+</table>
+
+<h2>Market snapshot — watchlist</h2>
+<table><tr><th>Token</th><th>Price</th><th>24h change</th><th>24h volume</th><th>Market cap</th></tr>
+<tr><td>SOL</td><td>$65.82</td><td>-8.5%</td><td>$2.1B</td><td>$33.0B</td></tr><tr><td>JUP</td><td>$0.2210</td><td>-8.1%</td><td>$45.0M</td><td>$735.0M</td></tr><tr><td>RAY</td><td>$1.30</td><td>-5.2%</td><td>$30.0M</td><td>$380.0M</td></tr><tr><td>BONK</td><td>$0.00001234</td><td>+6.5%</td><td>$120.0M</td><td>$950.0M</td></tr><tr><td>POPCAT</td><td>$0.4500</td><td>-12.3%</td><td>$25.0M</td><td>$440.0M</td></tr><tr><td>WIF</td><td>$0.6200</td><td>-9.1%</td><td>$60.0M</td><td>$620.0M</td></tr>
+</table>
+
+<h2>New pools to watch</h2>
+<table><tr><th>Pool</th><th>Tail Score</th><th>Liquidity</th><th>Link</th></tr>
+<tr><td>SPROUT / SOL</td><td><div class='bar watch'><span style='width:62%'></span></div><span class='verdict watch'>61.7 — Watch</span></td><td>$400.0k</td><td><a href="https://www.geckoterminal.com/solana/pools/sample7">pool</a></td></tr><tr><td>FRESH / SOL</td><td><div class='bar risky'><span style='width:44%'></span></div><span class='verdict risky'>44.2 — Risky</span></td><td>$25.0k</td><td><a href="https://www.geckoterminal.com/solana/pools/sample6">pool</a></td></tr>
+</table>
+
+<h2>Signals</h2>
+<ul>
+<li>Strong pick: AAA / SOL — Tail Score 95.9/100, liquidity $800.0k.</li><li>Sell pressure: DUMP / SOL — only 10% buys in 24h (100 buys vs 900 sells).</li><li>Thin liquidity: THIN / SOL — $500 in the pool; easy to move, hard to exit.</li><li>Brand-new pool: FRESH / SOL — 2.0h old, Tail Score 44.2 (new-pool cap applies under 6h).</li><li>Watchlist gainer: BONK +6.5% in 24h.</li><li>Watchlist sell-off: POPCAT -12.3% in 24h.</li><li>Scores are provisional: holder-concentration and mint/freeze data are unavailable without the Analyst key, so Tail Scores are renormalised over liquidity, age and sell pressure only — check before swapping.</li>
+</ul>
+
+<h2>Check any token — Solana Action / Blink</h2>
+<p>Paste a Solana token mint address into the Blink and get the same
+due-diligence memo on demand. Read-only: the Action returns a Memo
+transaction carrying the Tail Score — no SOL moves.</p>
+<pre><code>GET  /api/actions/check
+POST /api/actions/check?token=&lt;mint&gt;   {"account": "&lt;your wallet&gt;"}
+# -&gt; {"transaction": "&lt;base64 memo tx&gt;", "message": "&lt;full memo&gt;"}</code></pre>
+<p>Run it locally:</p>
+<pre><code>python3 -m src.blink --serve --port 8080
+python3 -m src.blink --check &lt;MINT&gt;</code></pre>
+
+<h2>Daily briefs</h2>
+<ul>
+<li><a href="../briefs/2026-12-04/index.html">Daily brief — 2026-12-04</a></li>
+</ul>
+
+<h2>How it works</h2>
+<p><strong>CoinGecko API:</strong> trending pools, new pools and watchlist
+prices drive the score and the brief; token info, top holders and
+per-address price (Analyst key) add the holder-concentration and
+security components. <strong>Solana:</strong> onchain pool/token data for
+network <code>solana</code> is the product's core input, plus the
+Action/Blink above.</p>
+<p>Tail Score v1 weights: liquidity 30, pool_age 15, holder_concentration 20, security 20, sell_pressure 15. 24h volume is context only, not part
+of the score. Hard caps: liquidity &lt; $1,000 caps the score at 25; pool
+age &lt; 6h caps it at 50. Verdicts: &ge;75 Strong, 50&ndash;74 Watch,
+25&ndash;49 Risky, &lt;25 Avoid.</p>
+
+<footer>
+<p>Not financial advice. Scores are a screening aid, not a recommendation
+&mdash; always check the pool yourself before swapping.</p>
+<p>Data by CoinGecko API. TailWatch — built 1&ndash;15 Dec 2026 for the
+CoinGecko Long Tail hackathon (Superteam Earn).</p>
+</footer>
+</body>
+</html>
