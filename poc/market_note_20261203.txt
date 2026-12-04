@@ -1,0 +1,20 @@
+TailWatch PoC market note — 2026-12-03T13:27:34+00:00 (UTC)
+Source: CoinGecko API, free tier, no key. Data by CoinGecko API.
+
+== Long-tail Solana watchlist (24h) ==
+  SOL      $63.81          24h -11.78%  vol $5,561,254,528
+  JUP: no data
+  RAY      $1.23           24h -10.89%  vol $28,413,869
+  BONK     $2.03e-06       24h -6.94%  vol $28,990,210
+  POPCAT   $0.0274104      24h -3.93%  vol $5,750,780
+  WIF      $0.131447       24h -5.65%  vol $46,931,832
+
+== Top 5 trending Solana pools ==
+  Jellykit / SOL               $0.000155019  h24 -87.493%  vol24h $2,715,642  liq $33,666  created 2026-12-02
+  STONK / SOL                  $0.0583047    h24 17.376%  vol24h $10,749,246  liq $527,388  created 2026-08-12
+  Warren / BRK.Bx              $0.0113516    h24 -55.571%  vol24h $2,129,511  liq $59,179  created 2026-12-01
+  PQC / SOL                    $0.000359057  h24 963.33%  vol24h $2,170,947  liq $65,412  created 2026-10-08
+  SI / NVDAx                   $0.0176494    h24 7.48%  vol24h $1,629,174  liq $537,022  created 2026-09-21
+
+Note: free tier works for price + trending pools. Per-address
+token_price needs an API key (401 without one) — see ARCHITECTURE.md.
